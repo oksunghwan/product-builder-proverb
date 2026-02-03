@@ -30,3 +30,271 @@
 [debug] [2026-02-03T14:20:48.273Z] > authorizing via signed-in user (amplesky358@gmail.com)
 [debug] [2026-02-03T14:20:48.273Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
 [debug] [2026-02-03T14:20:48.274Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:47:34.762Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:47:34.763Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:47:46.831Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:47:46.831Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:47:46.838Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:47:46.840Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:47:46.848Z] No OAuth tokens found
+[debug] [2026-02-03T14:47:46.852Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-02-03T14:47:47.379Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-02-03T14:47:47.380Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:48:05.248Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:48:05.248Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:48:05.260Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:48:05.261Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:48:05.265Z] No OAuth tokens found
+[debug] [2026-02-03T14:48:05.265Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudresourcemanager.googleapis.com [none]
+[debug] [2026-02-03T14:48:05.265Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudresourcemanager.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:48:06.316Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudresourcemanager.googleapis.com 200
+[debug] [2026-02-03T14:48:06.316Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudresourcemanager.googleapis.com [omitted]
+[debug] [2026-02-03T14:48:06.332Z] No OAuth tokens found
+[debug] [2026-02-03T14:48:06.333Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 [none]
+[debug] [2026-02-03T14:48:07.140Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 200
+[debug] [2026-02-03T14:48:07.140Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 {"projectNumber":"765374851975","projectId":"prdct-proverb-71440296-73b26","lifecycleState":"ACTIVE","name":"Firebase app","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-02-03T13:32:21.930005Z"}
+[info] Updating Studio Workspace active project to match Firebase CLI 'prdct-proverb-71440296-73b26'
+[error] Failed to update Firebase Project for Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[info] Now using project prdct-proverb-71440296-73b26
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:49:00.484Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:49:00.485Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:49:00.489Z] No OAuth tokens found
+[debug] [2026-02-03T14:49:00.489Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:49:00.759Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:49:00.763Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:49:00.770Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:49:00.770Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:49:00.770Z] No OAuth tokens found
+[debug] [2026-02-03T14:49:00.770Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:49:00.989Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:49:00.990Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-03T14:49:00.991Z] No OAuth tokens found
+[debug] [2026-02-03T14:49:00.991Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 [none]
+[debug] [2026-02-03T14:49:01.223Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 200
+[debug] [2026-02-03T14:49:01.223Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/prdct-proverb-71440296-73b26 {"projectNumber":"765374851975","projectId":"prdct-proverb-71440296-73b26","lifecycleState":"ACTIVE","name":"Firebase app","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2026-02-03T13:32:21.930005Z"}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:21.274Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.275Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.278Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.279Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.280Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.281Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.281Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.282Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.283Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.283Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.284Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.284Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.287Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:50:21.346Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:50:21.617Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:50:21.617Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-03T14:50:21.634Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.634Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.635Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.635Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.635Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.636Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.636Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.636Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.638Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.638Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.638Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.638Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.638Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.639Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.639Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.639Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.639Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.640Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.640Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.640Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.640Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.641Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.641Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.641Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.641Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.641Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.641Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.641Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.666Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.666Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.666Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.666Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.667Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.667Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:21.667Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:21.668Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:21.668Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.669Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.672Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.672Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.675Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.675Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.677Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.677Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.680Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.680Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.683Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.683Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.687Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.687Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.690Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-02-03T14:50:21.690Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:21.692Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com [none]
+[debug] [2026-02-03T14:50:21.693Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.390Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:50:22.390Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[debug] [2026-02-03T14:50:22.392Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.392Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.392Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.392Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.393Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.393Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.393Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.393Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.393Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.393Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.393Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.394Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.394Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.394Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.394Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.394Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.394Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.395Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.395Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.395Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.395Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.396Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.396Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.396Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.396Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.396Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.396Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.397Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.407Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.407Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.407Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.407Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.408Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.408Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.408Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.408Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.408Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.411Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.416Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.416Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.419Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.419Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.420Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.420Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.422Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.423Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.424Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.424Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.426Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.426Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.427Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-02-03T14:50:22.427Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.428Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com [none]
+[debug] [2026-02-03T14:50:22.429Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com  x-goog-user-project=prdct-proverb-71440296-73b26
+[debug] [2026-02-03T14:50:22.742Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com 200
+[debug] [2026-02-03T14:50:22.743Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.776Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-02-03T14:50:22.776Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.779Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com 403
+[debug] [2026-02-03T14:50:22.780Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com [omitted]
+[debug] [2026-02-03T14:50:22.784Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com 200
+[debug] [2026-02-03T14:50:22.784Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.807Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2026-02-03T14:50:22.807Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.821Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com 200
+[debug] [2026-02-03T14:50:22.822Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.825Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com 200
+[debug] [2026-02-03T14:50:22.825Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.832Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com 200
+[debug] [2026-02-03T14:50:22.837Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:22.843Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-02-03T14:50:22.844Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com [omitted]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:22.854Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.854Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.854Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.854Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:22.854Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:22.854Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:22.855Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:50:23.451Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com 403
+[debug] [2026-02-03T14:50:23.452Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseio.com [omitted]
+[debug] [2026-02-03T14:50:23.470Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com 200
+[debug] [2026-02-03T14:50:23.470Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/fcm.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.485Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-02-03T14:50:23.485Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.489Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-02-03T14:50:23.489Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.491Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com 200
+[debug] [2026-02-03T14:50:23.491Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.503Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com 200
+[debug] [2026-02-03T14:50:23.503Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.526Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com 200
+[debug] [2026-02-03T14:50:23.526Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.533Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com 200
+[debug] [2026-02-03T14:50:23.535Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/firestore.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.541Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com 200
+[debug] [2026-02-03T14:50:23.543Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/services/storage.googleapis.com [omitted]
+[debug] [2026-02-03T14:50:23.883Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:50:23.883Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:23.886Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:23.886Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:23.909Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:23.911Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:23.912Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:23.912Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:23.912Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:23.912Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:23.912Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:23.920Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:23.920Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:23.920Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:23.920Z] No OAuth tokens found
+[debug] [2026-02-03T14:50:23.920Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:23.920Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:23.921Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo [none]
+[debug] [2026-02-03T14:50:24.150Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:50:24.150Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:24.154Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:24.154Z] > authorizing via signed-in user (amplesky358@gmail.com)
+[debug] [2026-02-03T14:50:24.161Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo 200
+[debug] [2026-02-03T14:50:24.161Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/prdct-proverb-71440296-73b26/billingInfo {"name":"projects/prdct-proverb-71440296-73b26/billingInfo","projectId":"prdct-proverb-71440296-73b26","billingAccountName":"","billingEnabled":false}
+[error] Failed to fetch Firebase Project from Studio Workspace because WORKSPACE_SLUG environment variable is empty
+[debug] [2026-02-03T14:50:24.166Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2026-02-03T14:50:24.166Z] > authorizing via signed-in user (amplesky358@gmail.com)
